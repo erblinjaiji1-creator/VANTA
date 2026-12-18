@@ -1,0 +1,6 @@
+{
+  "name": "VANTA R",
+  "description": "Four-step interactive sports-car configurator with scripted circle-reveal, wheel-spin, and wipe transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
